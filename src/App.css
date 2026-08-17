@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+* {
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  background-color: #E1DFE6;
+}
+
+.navbar p {
+padding: 12px 15px;
+}
+
+.HeroHead h1 {
+  margin-top: 40px;
+  margin-bottom: 15px;
+}
+
+.cardBody {
+  margin: 30px 400px;
+  border-radius: 10px;
+  
+}
+
+ul {
+  margin-left: 350px;
+  
+}
+
+li {
+  border-radius: 20px;
+  border: 2px solid black;
+  height: 30px;
+  width: 30px;
+  margin-top: 20px;
+  text-align: center;
+  margin: auto;
+  margin-left: 20px;
+  cursor: pointer;
+}
+
+.advices {
+  text-align: center;
+  margin-top: 100px;
+  color: black;
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.cardBtns {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 200px;
+}
+
+.cardBtns button {
+  width: 100px;
+}
